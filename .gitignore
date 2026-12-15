@@ -1,0 +1,8 @@
+.env
+.spotify_cache*
+.venv/
+__pycache__/
+output/*
+!output/.gitkeep
+downloads/*
+!downloads/.gitkeep
