@@ -198,6 +198,13 @@ The original entry point is `Youtube downloader from spotify GIT.py`. It include
 
 A syntax-only check can be performed without executing the script's network calls:
 
+## Troubleshooting
+
+- Ensure all required Python dependencies are installed.
+- Verify your Spotify API credentials.
+- Make sure FFmpeg is installed and accessible from your system PATH.
+- Check your internet connection before downloading.
+
 ```bash
 python -m py_compile "Youtube downloader from spotify GIT.py"
 ```
